@@ -105,6 +105,7 @@ Learn Linux, DevOps, cybersecurity, and cloud with hands-on labs in your browser
 | [Open Pi - Raspberry Pi Manager](https://openpi.uk/) | About 20% off · through Nov 30, 2026 (PT); 500 redemptions | US$4.79 · single-user lifetime | [`ARTSVITBF20`](https://apps.apple.com/redeem?ctx=offercodes&id=6762019524&code=ARTSVITBF20) |
 | [Piloterr](https://www.piloterr.com/blackfriday) | 50% off · first 3 months | From $24.50 / month · first 3 months | `BLACKFRIDAY50` |
 | [PortDroid](https://portdroid.net/black-friday-2026) | 50% off | $4.69 · lifetime | `CYBER_2026` |
+| [ProWebLook](https://proweblook.com/pricing) | 30% off · never-expiring API credit packs & plans · Nov 29–Dec 16, 2026 | From $3.49 · WhatsApp/Phone/Email/GeoIP/MCP | `BFCM2026` |
 | [Proxyman](https://proxyman.com/pricing) | 30% off | $62.30 · Standard | `BF2026` |
 | [Pulsetic](https://pulsetic.com/black-friday) | 35% off · first payment · Nov 16–Dec 3, 2026 | $58.50 / year · Solo, first year | `BLACKFRIDAY35` |
 | [React PDF Kit](https://www.react-pdf-kit.dev/pricing) | 50% off | $44.50 · one-time | `BFCM2026` |
