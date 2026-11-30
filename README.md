@@ -53,6 +53,7 @@ Learn Linux, DevOps, cybersecurity, and cloud with hands-on labs in your browser
 | [Aster Mail](https://astermail.org/) | 50% off | $4.49 / month | — |
 | [CyberGhost](https://www.cyberghostvpn.com/) | 83% off | $61.32 / 28 months | — |
 | [ExpressVPN](https://www.expressvpn.com/pricing) | Up to 80% off | From $83.72 / 28 months | — |
+| [HOL Guard](https://hol.org/guard) | 30% off | — | `PROTECT-YOUR-AGENT` |
 | [Imunify360](https://www.imunify360.com/) | Up to 40% off | — | — |
 | [IPVanish](https://www.ipvanish.com/black-friday/) | See offer | From $2.19 / month · 2-year plan | — |
 | [Leave Me Alone](https://leavemealone.com/pricing/) | 83% off · Unlimited plan, yearly | $59 / year · Unlimited inboxes, same price at renewal | — |
