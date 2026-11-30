@@ -332,6 +332,7 @@ Learn Linux, DevOps, cybersecurity, and cloud with hands-on labs in your browser
 | [Command-Tab Plus 2](https://noteifyapp.com/command-tab-plus/) | 30% off | $20.99 · lifetime | `MACPLUSBLACKFRIDAY26` |
 | [CoolDock](https://cooldock.app/) | 50% off | €19.99 · lifetime | `BLACK2026FRIDAY50` |
 | [Cozy](https://cozyjournal.app/) | 50% off | $24.50 · one-time | `BLACKFRIDAY` |
+| [Craft](https://www.craft.do/pricing) | 40% off yearly, 20% off monthly, kept at every renewal | $57.59/year for Plus, was $95.99 (US price, local prices vary) | `BLACKFRIDAY26-A` (yearly), `BLACKFRIDAY26-M` (monthly) |
 | [Crisp](https://crispvideo.app/pricing/) | Black Friday sale · through Dec 2, 2026 | $9.99 · one-time | — |
 | [Cue (AppsByMo)](https://appsbymo.app/cue/) | 50% off | $14.50 · one-time | `BLACKFRIDAY` |
 | [Cue (iOS)](https://apps.apple.com/app/id6805111378) | 25% off Pro | $18.90 · lifetime | `BLACKFRIDAY2026` |
