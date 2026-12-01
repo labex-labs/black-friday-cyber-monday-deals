@@ -56,6 +56,7 @@ Learn Linux, DevOps, cybersecurity, and cloud with hands-on labs in your browser
 | [Imunify360](https://www.imunify360.com/) | Up to 40% off | — | — |
 | [IPVanish](https://www.ipvanish.com/black-friday/) | See offer | From $2.19 / month · 2-year plan | — |
 | [Leave Me Alone](https://leavemealone.com/pricing/) | 83% off · Unlimited plan, yearly | $59 / year · Unlimited inboxes, same price at renewal | — |
+| [Modern Security AI Security Certification](https://www.modernsecurity.io/courses/ai-security-certification) | 20% off · hands-on AI security training · ends Jan 4, 2027 | — | `msec-bf20` |
 | [NordPass](https://nordpass.com/black-friday/) | Up to 50% off · annual | — | — |
 | [NordVPN](https://nordvpn.com/black-friday/) | Up to 78% off | From $3.49 / month · prepaid plan | — |
 | [OffSeq Breach](https://breach.offseq.com/en#pricing) | 50% off | — | `BLACK` |
