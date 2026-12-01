@@ -170,6 +170,7 @@ Learn Linux, DevOps, cybersecurity, and cloud with hands-on labs in your browser
 | [Fluent 2](https://fluentmac.app/) | 25% off | $36.75 · Basic | `BF2026` |
 | [MakeMidas](https://makemidas.com/pricing) | Up to 25% more credits · credit packs | $10 · 1,250 credits (was 1,000) · one-time | — |
 | [Mo](https://appsbymo.app/mo/) | 50% off | — | `BLACKFRIDAY` |
+| [Molyin](https://molyin.com/black-friday) | 20% off annual (up to 60% off monthly) & packs | $7.99/mo · yearly | — |
 | [Nivon](https://nivon.ai/) | 30% off | — | `BLFCM2026` |
 | [PDF Pals](https://pdfpals.com/buy) | 20% off Basic/Plus; $149 lifetime | $149.00 · lifetime | `BF20` |
 | [PromptClaw](https://vifly.net/) | 50% off | $4.49 · lifetime | — |
