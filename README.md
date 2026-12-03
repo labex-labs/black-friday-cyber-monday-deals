@@ -115,6 +115,7 @@ Learn Linux, DevOps, cybersecurity, and cloud with hands-on labs in your browser
 | [SSH Workbench](https://sshworkbench.com/) | 50% off | $99.00 · lifetime | `FCBF26` |
 | [TablePlus](https://tableplus.com/pricing) | 25% off | $74.25 · one-time | `BLACK_FRIDAY_2026` |
 | [TablePro](https://tablepro.app/black-friday) | 40% off | $47.40 · one-time | `BLACKFRIDAY2026` |
+| [Taskade Genesis](https://www.taskade.com/pricing) | 30% off · first invoice · yearly plan · new subscribers · through Dec 31, 2026 (PT) | From $10 / month · Pro, billed yearly | `CYBER` |
 | [TCP Viewer](https://tcpviewer.proxyman.com/pricing) | 30% off | $20.30 · Standard | `BF2026` |
 | [TeaGo](https://teago.artsvit.com/) | About 20% off · through Nov 30, 2026 (PT); 500 redemptions | US$3.99 · single-user lifetime | [`ARTSVITBF20`](https://apps.apple.com/redeem?ctx=offercodes&id=6805488091&code=ARTSVITBF20) |
 | [Toplify](https://toplify.app) | $40 off · Nov 15–Dec 1, 2026 | $49.99 USD · lifetime (was $89.99) | [`BLKFR2026`](https://apps.apple.com/redeem?ctx=offercodes&id=6782706682&code=BLKFR2026) |
@@ -183,6 +184,7 @@ Learn Linux, DevOps, cybersecurity, and cloud with hands-on labs in your browser
 | [Slashspace](https://www.slashspace.ai/) | 51% off | $122.01 · lifetime | `BF2026` |
 | [SmartyTab](https://smartytab.app/) | 30% off | $69.30 · lifetime | — |
 | [Supacite](https://supacite.com/) | Lifetime offer | $89.00 early tier; $129.00 later · lifetime | `CITEBF` |
+| [Taskade Genesis](https://www.taskade.com/pricing) | 30% off · first invoice · yearly plan · new subscribers · through Dec 31, 2026 (PT) | From $10 / month · Pro, billed yearly | `CYBER` |
 | [Tidio Lyro AI](https://www.tidio.com/black-friday/) | $1 monthly introductory offer | $1.00 / month · first 2 months | — |
 | [TypingMind](https://www.typingmind.com/) | 60% off | — | `BLACKFRIDAY2026` |
 | [Vinaa](https://www.vinaa.ai/) | 44% off | $39.00 · lifetime | — |
