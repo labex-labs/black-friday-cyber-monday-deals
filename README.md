@@ -320,7 +320,7 @@ Learn Linux, DevOps, cybersecurity, and cloud with hands-on labs in your browser
 | [AppsByMo](https://appsbymo.app/) | 50% off | — | `BLACKFRIDAY` |
 | [Aurio](https://aurio.dev/) | 25% off | $30.00 · one-time | `BLACKFRIDAY26` |
 | [Beaming](https://trybeaming.app/) | 40% off | — | `BLACKFRIDAY40` |
-| [Check Engine SEO](https://checkengineseo.com/pricing/) | Black Friday sale · through Dec 2, 2026 | $19.99 · one-time | — |
+| [Check Engine SEO](https://checkengineseo.com/pricing/?utm_source=github&utm_medium=deal-list&utm_campaign=holiday-2026) | 50% off with code HOLIDAY, ends 31 Dec 2026 | $19.50 · one-time | `HOLIDAY` |
 | [CheckCam](https://checkcam.zorrinapps.com/#black-friday) | 50% off Lifetime (regularly $14.99 USD) | $7.49 USD · lifetime | `BFCM26` |
 | [Chronoid](https://www.chronoid.app/pricing) | 50% off | $74.50 · lifetime | `BLACKFRIDAY26` |
 | [Chute](https://appsbymo.app/chute/) | 50% off | — | `BLACKFRIDAY` |
@@ -332,7 +332,7 @@ Learn Linux, DevOps, cybersecurity, and cloud with hands-on labs in your browser
 | [Command-Tab Plus 2](https://noteifyapp.com/command-tab-plus/) | 30% off | $20.99 · lifetime | `MACPLUSBLACKFRIDAY26` |
 | [CoolDock](https://cooldock.app/) | 50% off | €19.99 · lifetime | `BLACK2026FRIDAY50` |
 | [Cozy](https://cozyjournal.app/) | 50% off | $24.50 · one-time | `BLACKFRIDAY` |
-| [Crisp](https://crispvideo.app/pricing/) | Black Friday sale · through Dec 2, 2026 | $9.99 · one-time | — |
+| [Crisp](https://crispvideo.app/pricing/?utm_source=github&utm_medium=deal-list&utm_campaign=holiday-2026) | 50% off with code HOLIDAY, ends 31 Dec 2026 | $14.50 · one-time | `HOLIDAY` |
 | [Cue (AppsByMo)](https://appsbymo.app/cue/) | 50% off | $14.50 · one-time | `BLACKFRIDAY` |
 | [Cue (iOS)](https://apps.apple.com/app/id6805111378) | 25% off Pro | $18.90 · lifetime | `BLACKFRIDAY2026` |
 | [datacheck.cc](https://datacheck.cc/en/pricing) | 30% off · one-time packs and perpetual licenses | From HK$81.20 · one-time | — |
@@ -385,7 +385,7 @@ Learn Linux, DevOps, cybersecurity, and cloud with hands-on labs in your browser
 | [Noteline](https://noteline.io/pricing) | 50% off | — | — |
 | [OkayTab](https://okaytab.app/) | 30% off · first billing period | $2.51 · first month | `BLACKFRIDAY2026` |
 | [Options Matrix Pro](https://www.optionsmatrixpro.com/black-friday) | 50% off · first year or first 3 months | From US$50.00 / year · first year; from US$5.00 / month · first 3 months | — |
-| [Outlier](https://outlier.host/pricing/) | Black Friday sale · through Dec 2, 2026 | $16.99 · one-time | — |
+| [Outlier](https://outlier.host/pricing/?utm_source=github&utm_medium=deal-list&utm_campaign=holiday-2026) | 50% off with code HOLIDAY, ends 31 Dec 2026 | $19.50 · one-time | `HOLIDAY` |
 | [Overcal](https://indiegoodies.com/overcal) | 50% off | $3.99 · lifetime | `INDIEGOODIESBF26` |
 | [Parallels Desktop for Mac](https://www.parallels.com/products/desktop/buy/) | 50% off | — | — |
 | [Paste](https://pasteapp.io/black-friday-2026) | 50% off · first year | $14.99 / year · first year | `BLACKFRIDAY2026` |
