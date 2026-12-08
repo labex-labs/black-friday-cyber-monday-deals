@@ -183,6 +183,7 @@ Learn Linux, DevOps, cybersecurity, and cloud with hands-on labs in your browser
 | [Slashspace](https://www.slashspace.ai/) | 51% off | $122.01 · lifetime | `BF2026` |
 | [SmartyTab](https://smartytab.app/) | 30% off | $69.30 · lifetime | — |
 | [Supacite](https://supacite.com/) | Lifetime offer | $89.00 early tier; $129.00 later · lifetime | `CITEBF` |
+| [TextTony](https://texttony.app/buy?coupon=BF2026) | 50% off · all one-time licence tiers · Dec 6–10, 2026 | $5.00 · 1 Mac one-time licence | `BF2026` |
 | [Tidio Lyro AI](https://www.tidio.com/black-friday/) | $1 monthly introductory offer | $1.00 / month · first 2 months | — |
 | [TypingMind](https://www.typingmind.com/) | 60% off | — | `BLACKFRIDAY2026` |
 | [Vinaa](https://www.vinaa.ai/) | 44% off | $39.00 · lifetime | — |
