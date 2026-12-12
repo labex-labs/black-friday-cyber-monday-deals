@@ -427,6 +427,7 @@ Learn Linux, DevOps, cybersecurity, and cloud with hands-on labs in your browser
 | [Tutti](https://tutti.barrybarrywu.com/#pricing) | 30.8% off | US$8.99 · one-time | — |
 | [Typefu](https://indiegoodies.com/typefu) | 50% off | $3.99 · lifetime | `INDIEGOODIESBF26` |
 | [Upto](https://macupto.com/) | 10% off | $13.49 / first year · 5 Macs | `UPTOBLACKFRIDAY` |
+| [Useful Mac Apps Mega Pack](https://usefulmacapps.com/mega-pack) | 42% off buying separately · Dec 12, 2026–Jan 15, 2027 | $34.99 · one-time | — |
 | [Vigil](https://appsbymo.app/vigil/) | 50% off | — | `BLACKFRIDAY` |
 | [VoiceOS](https://www.voiceos.com/pricing) | See offer | — | — |
 | [What Happened](https://appsbymo.app/whathappened/) | 50% off | — | `BLACKFRIDAY` |
