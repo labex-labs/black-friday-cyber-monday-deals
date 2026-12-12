@@ -115,6 +115,7 @@ Learn Linux, DevOps, cybersecurity, and cloud with hands-on labs in your browser
 | [SSH Workbench](https://sshworkbench.com/) | 50% off | $99.00 · lifetime | `FCBF26` |
 | [TablePlus](https://tableplus.com/pricing) | 25% off | $74.25 · one-time | `BLACK_FRIDAY_2026` |
 | [TablePro](https://tablepro.app/black-friday) | 40% off | $47.40 · one-time | `BLACKFRIDAY2026` |
+| [Taskade Genesis](https://www.taskade.com/pricing) | 30% off · first year · yearly plan · new subscribers · through Dec 31, 2026 (PT) | $84.00 / year · first year of Pro | `CYBER` |
 | [TCP Viewer](https://tcpviewer.proxyman.com/pricing) | 30% off | $20.30 · Standard | `BF2026` |
 | [TeaGo](https://teago.artsvit.com/) | About 20% off · through Nov 30, 2026 (PT); 500 redemptions | US$3.99 · single-user lifetime | [`ARTSVITBF20`](https://apps.apple.com/redeem?ctx=offercodes&id=6805488091&code=ARTSVITBF20) |
 | [Toplify](https://toplify.app) | $40 off · Nov 15–Dec 1, 2026 | $49.99 USD · lifetime (was $89.99) | [`BLKFR2026`](https://apps.apple.com/redeem?ctx=offercodes&id=6782706682&code=BLKFR2026) |
