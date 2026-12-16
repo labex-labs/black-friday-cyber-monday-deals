@@ -353,7 +353,6 @@
 | [Everlog Journal](https://apps.apple.com/app/everlog-journal/id1519935634) | 50% 할인 | $29.99 · 평생 이용 | — |
 | [ExtraBar](https://extrabar.app/) | 50% 할인 | — | `BLACK2026FRIDAY50` |
 | [ExtraDock](https://extradock.app/) | 50% 할인 | €19.99 · 평생 이용 | `BLACK2026FRIDAY50` |
-| [Fadeclock](https://fadeclock.app/#price) | 50% 할인 · 2026-11-30까지 (PT) | $6.00 · 일회성 결제 | `BF2026` |
 | [FileOctopus](https://www.fileoctopus.com/black-friday.html) | 50% 할인 | $14.99 · 일회성 결제, 2 Macs | `BLACKFRIDAY2026` |
 | [Files to Notion](https://www.files2notion.com/) | 20% 할인 | $31.20 · 일회성 결제 | `BLACK2026FRIDAY` |
 | [Fileside](https://www.fileside.app/) | 50% 할인 | $16.50 · 평생 이용 | `BLKFRD26` |

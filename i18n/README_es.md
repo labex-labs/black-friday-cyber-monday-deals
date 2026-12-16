@@ -353,7 +353,6 @@ Aprende Linux, DevOps, ciberseguridad y tecnologías de la nube con laboratorios
 | [Everlog Journal](https://apps.apple.com/app/everlog-journal/id1519935634) | 50% de descuento | $29.99 · de por vida | — |
 | [ExtraBar](https://extrabar.app/) | 50% de descuento | — | `BLACK2026FRIDAY50` |
 | [ExtraDock](https://extradock.app/) | 50% de descuento | €19.99 · de por vida | `BLACK2026FRIDAY50` |
-| [Fadeclock](https://fadeclock.app/#price) | 50% de descuento · hasta el 2026-11-30 (PT) | $6.00 · pago único | `BF2026` |
 | [FileOctopus](https://www.fileoctopus.com/black-friday.html) | 50% de descuento | $14.99 · pago único, 2 Macs | `BLACKFRIDAY2026` |
 | [Files to Notion](https://www.files2notion.com/) | 20% de descuento | $31.20 · pago único | `BLACK2026FRIDAY` |
 | [Fileside](https://www.fileside.app/) | 50% de descuento | $16.50 · de por vida | `BLKFRD26` |

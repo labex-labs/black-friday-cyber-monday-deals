@@ -353,7 +353,6 @@
 | [Everlog Journal](https://apps.apple.com/app/everlog-journal/id1519935634) | 50% 割引 | $29.99 · 買い切り・無期限 | — |
 | [ExtraBar](https://extrabar.app/) | 50% 割引 | — | `BLACK2026FRIDAY50` |
 | [ExtraDock](https://extradock.app/) | 50% 割引 | €19.99 · 買い切り・無期限 | `BLACK2026FRIDAY50` |
-| [Fadeclock](https://fadeclock.app/#price) | 50% 割引 · 2026-11-30 まで (PT) | $6.00 · 一括払い | `BF2026` |
 | [FileOctopus](https://www.fileoctopus.com/black-friday.html) | 50% 割引 | $14.99 · 一括払い, 2 Macs | `BLACKFRIDAY2026` |
 | [Files to Notion](https://www.files2notion.com/) | 20% 割引 | $31.20 · 一括払い | `BLACK2026FRIDAY` |
 | [Fileside](https://www.fileside.app/) | 50% 割引 | $16.50 · 買い切り・無期限 | `BLKFRD26` |

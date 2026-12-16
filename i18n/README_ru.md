@@ -353,7 +353,6 @@
 | [Everlog Journal](https://apps.apple.com/app/everlog-journal/id1519935634) | Скидка 50% | $29.99 · бессрочно | — |
 | [ExtraBar](https://extrabar.app/) | Скидка 50% | — | `BLACK2026FRIDAY50` |
 | [ExtraDock](https://extradock.app/) | Скидка 50% | €19.99 · бессрочно | `BLACK2026FRIDAY50` |
-| [Fadeclock](https://fadeclock.app/#price) | скидка 50% · до 2026-11-30 (PT) | $6.00 · разовый платёж | `BF2026` |
 | [FileOctopus](https://www.fileoctopus.com/black-friday.html) | Скидка 50% | $14.99 · разовый платёж, 2 Macs | `BLACKFRIDAY2026` |
 | [Files to Notion](https://www.files2notion.com/) | Скидка 20% | $31.20 · разовый платёж | `BLACK2026FRIDAY` |
 | [Fileside](https://www.fileside.app/) | Скидка 50% | $16.50 · бессрочно | `BLKFRD26` |

@@ -353,7 +353,6 @@
 | [Everlog Journal](https://apps.apple.com/app/everlog-journal/id1519935634) | 立减 50% | $29.99 · 终身版 | — |
 | [ExtraBar](https://extrabar.app/) | 立减 50% | — | `BLACK2026FRIDAY50` |
 | [ExtraDock](https://extradock.app/) | 立减 50% | €19.99 · 终身版 | `BLACK2026FRIDAY50` |
-| [Fadeclock](https://fadeclock.app/#price) | 立减 50% · 截至 2026-11-30 (PT) | $6.00 · 一次性付款 | `BF2026` |
 | [FileOctopus](https://www.fileoctopus.com/black-friday.html) | 立减 50% | $14.99 · 一次性购买，2 台 Mac | `BLACKFRIDAY2026` |
 | [Files to Notion](https://www.files2notion.com/) | 立减 20% | $31.20 · 一次性购买 | `BLACK2026FRIDAY` |
 | [Fileside](https://www.fileside.app/) | 立减 50% | $16.50 · 终身版 | `BLKFRD26` |
