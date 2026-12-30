@@ -320,7 +320,7 @@ Learn Linux, DevOps, cybersecurity, and cloud with hands-on labs in your browser
 | [AppsByMo](https://appsbymo.app/) | 50% off | — | `BLACKFRIDAY` |
 | [Aurio](https://aurio.dev/) | 25% off | $30.00 · one-time | `BLACKFRIDAY26` |
 | [Beaming](https://trybeaming.app/) | 40% off | — | `BLACKFRIDAY40` |
-| [Check Engine SEO](https://checkengineseo.com/pricing/?utm_source=github&utm_medium=deal-list&utm_campaign=holiday-2026) | 27% off, only $28.47 until January 31, with code NEWYEAR27 | $28.47 · one-time | `NEWYEAR27` |
+| [Check Engine SEO](https://checkengineseo.com/pricing/?utm_source=github&utm_medium=deal-list&utm_campaign=holiday-2026) | Only $19.99 until January 31. Then $39. | $19.99 · one-time | No code |
 | [CheckCam](https://checkcam.zorrinapps.com/#black-friday) | 50% off Lifetime (regularly $14.99 USD) | $7.49 USD · lifetime | `BFCM26` |
 | [Chronoid](https://www.chronoid.app/pricing) | 50% off | $74.50 · lifetime | `BLACKFRIDAY26` |
 | [Chute](https://appsbymo.app/chute/) | 50% off | — | `BLACKFRIDAY` |
@@ -385,7 +385,7 @@ Learn Linux, DevOps, cybersecurity, and cloud with hands-on labs in your browser
 | [Noteline](https://noteline.io/pricing) | 50% off | — | — |
 | [OkayTab](https://okaytab.app/) | 30% off · first billing period | $2.51 · first month | `BLACKFRIDAY2026` |
 | [Options Matrix Pro](https://www.optionsmatrixpro.com/black-friday) | 50% off · first year or first 3 months | From US$50.00 / year · first year; from US$5.00 / month · first 3 months | — |
-| [Outlier](https://outlier.host/pricing/?utm_source=github&utm_medium=deal-list&utm_campaign=holiday-2026) | 27% off, only $28.47 until January 31, with code NEWYEAR27 | $28.47 · one-time | `NEWYEAR27` |
+| [Outlier](https://outlier.host/pricing/?utm_source=github&utm_medium=deal-list&utm_campaign=holiday-2026) | Only $16.99 until January 31. Then $39. | $16.99 · one-time | No code |
 | [Overcal](https://indiegoodies.com/overcal) | 50% off | $3.99 · lifetime | `INDIEGOODIESBF26` |
 | [Parallels Desktop for Mac](https://www.parallels.com/products/desktop/buy/) | 50% off | — | — |
 | [Paste](https://pasteapp.io/black-friday-2026) | 50% off · first year | $14.99 / year · first year | `BLACKFRIDAY2026` |
