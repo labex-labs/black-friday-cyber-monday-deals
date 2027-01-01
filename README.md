@@ -99,7 +99,7 @@ Learn Linux, DevOps, cybersecurity, and cloud with hands-on labs in your browser
 | [JuxtaCode](https://juxtacode.app/black-friday/) | 40% off | $24.00 · one-time | `BLACKFRIDAY26` |
 | [Karve](https://karve.dev/pricing/) | 75% off | $9.99 · one-time | — |
 | [Layerwise](https://layerwise.app/pricing) | 20% off | $12.00 / month | `BLACKFRIDAY2026` |
-| [Lidnight](https://lidnight.app/en/buy/) | 50% off | — | `BF50` |
+| [Lidnight](https://lidnight.app/en/buy/?from=sad-c-labex) | 50% off · Jan 1–16, 2027 · No code needed. The discount applies automatically. | $5.00 · one-time (3-Mac $7.50) | — |
 | [Looq](https://parcse.com/looq) | 10% off | $9.00 · one-time | `PARCSEBLACKFRIDAY` |
 | [Needling](https://andretan0.gumroad.com/l/leqnw/BLACKFRIDAY) | 60% off | $3.82 · one-time | — |
 | [Open Pi - Raspberry Pi Manager](https://openpi.uk/) | About 20% off · through Nov 30, 2026 (PT); 500 redemptions | US$4.79 · single-user lifetime | [`ARTSVITBF20`](https://apps.apple.com/redeem?ctx=offercodes&id=6762019524&code=ARTSVITBF20) |
